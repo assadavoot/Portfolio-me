@@ -16,7 +16,8 @@ export function TopNav() {
       <nav className="site-nav" aria-label="Primary navigation">
         {navItems.map((item) => {
           const Icon = item.icon;
-          const isActive = pathname === item.href;
+          const isActive =
+            pathname === item.href || (item.href !== "/" && pathname.startsWith(`${item.href}/`));
 
           return (
             <Link key={item.href} href={item.href} className={isActive ? "nav-link is-active" : "nav-link"}>

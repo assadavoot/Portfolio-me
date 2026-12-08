@@ -1,7 +1,8 @@
 import Link from "next/link";
-import { ArrowRight, BriefcaseBusiness, Mail, Sparkles } from "lucide-react";
+import { ArrowRight, BriefcaseBusiness, Code2, Mail, Sparkles } from "lucide-react";
 import { profile, projectSignals, skills } from "@/data/portfolio";
 import { SectionLink } from "@/components/SectionLink";
+import { ResumeLink } from "@/components/ResumeLink";
 
 export default function Home() {
   return (
@@ -16,16 +17,21 @@ export default function Home() {
             {profile.firstName}
             <span>{profile.lastName}</span>
           </h1>
+          <p className="hero-role">{profile.role}</p>
           <p className="hero-summary">{profile.summary}</p>
           <div className="hero-actions">
-            <Link href="/contact" className="primary-action">
-              <Mail size={18} aria-hidden="true" />
-              Get in touch
-            </Link>
-            <Link href="/projects" className="secondary-action">
+            <Link href="/projects" className="primary-action">
               View projects
               <ArrowRight size={18} aria-hidden="true" />
             </Link>
+            <ResumeLink />
+          </div>
+          <div className="hero-contact-links">
+            <Link href="/contact"><Mail size={16} aria-hidden="true" />Get in touch</Link>
+            <a href={profile.githubHref} target="_blank" rel="noopener noreferrer"
+              aria-label="View Assadavoot on GitHub (opens in a new tab)">
+              <Code2 size={16} aria-hidden="true" />GitHub
+            </a>
           </div>
         </div>
 
@@ -41,7 +47,7 @@ export default function Home() {
 
       <div className="stats-strip">
         {profile.stats.map((stat) => (
-          <div key={stat.label} className="stat-item">
+          <div key={stat.label} className={stat.isText ? "stat-item stat-item--text" : "stat-item"}>
             <strong>{stat.value}</strong>
             <span>{stat.label}</span>
           </div>

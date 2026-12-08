@@ -6,7 +6,7 @@ export default function ExperiencePage() {
     <PageShell
       kicker="// Experience"
       title="Where I've worked"
-      description="Eight years of experience across CRM, loyalty, internal systems, back-office applications and customer-facing web flows."
+      description="7+ years of experience across CRM, loyalty, internal systems, back-office applications and customer-facing web flows."
     >
       <div className="timeline">
         {experiences.map((job) => (

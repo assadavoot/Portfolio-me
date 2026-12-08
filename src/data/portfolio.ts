@@ -17,14 +17,16 @@ import {
 export const profile = {
   firstName: "Assadavoot",
   lastName: "Anukool",
-  availability: "Available for Senior Front End Developer / Full Stack Developer",
-  role: "Front-end Developer / Full Stack Developer",
+  availability: "Open to Senior Front-end / Mid Full Stack roles",
+  role: "Front-end focused Full Stack Developer",
   summary:
-    "Crafting web apps, back-office systems, CRM and loyalty platforms with React.js, Next.js, TypeScript and Node.js.",
+    "7+ years building CRM, loyalty and back-office applications with React, Next.js, TypeScript and Node.js, from requirements through production release.",
+  resumeHref: "/resume/Assadavoot-Anukool-Resume.pdf",
+  githubHref: "https://github.com/assadavoot",
   stats: [
-    { value: "8 yrs", label: "Experience" },
+    { value: "7+ years", label: "Experience" },
     { value: "3", label: "Companies" },
-    { value: "∞", label: "Components" }
+    { value: "Reusable UI Architecture", label: "Development focus", isText: true }
   ]
 };
 
@@ -69,7 +71,7 @@ export const skills = [
   {
     index: "05",
     area: "Professional",
-    title: "Soft Skills",
+    title: "Engineering Practices",
     icon: Users,
     items: ["Requirement Analysis", "System Design", "Debugging", "Code Review", "Agile"]
   }
@@ -119,110 +121,97 @@ export const education = {
   period: "2013 - 2017"
 };
 
-export const projects = [
+export type Project = {
+  title: string;
+  type: string;
+  role: string;
+  description: string;
+  contribution: string[];
+  stack: string[];
+  platformStack?: string[];
+  caseStudyHref?: string;
+  url: string | null;
+};
+
+export const projects: Project[] = [
   {
     title: "CRM Rocket Platform",
+    caseStudyHref: "/projects/crm-rocket",
     type: "CRM / Loyalty Platform",
+    role: "R&D / Front-end Developer",
     description:
       "Built CRM Rocket for loyalty operations: back-office modules for margin settings, transaction reports, reward configuration and internal workflows, plus responsive client flows for point redemption, discounts and rewards.",
     url: null,
+    contribution: [
+      "React / Next.js architecture, reusable TypeScript components and form validation.",
+      "Reward configuration, transaction reports and REST API integration."
+    ],
+    platformStack: ["Node.js", "Nest.js", "MongoDB"],
     stack: [
-      "Node.js",
-      "Nest.js",
-      "MongoDB",
       "React.js",
       "Next.js",
       "TypeScript",
       "Zustand",
       "Redux",
-      "State Management",
       "REST API",
-      "API Integration",
-      "Ant Design",
-      "Responsive Design",
-      "Git"
+      "Ant Design"
     ]
   },
   {
     title: "GB Wallet",
     type: "Back-Office Platform",
+    role: "Back-office Developer",
     description:
       "Built the full Back-Office web system for GB Wallet, including internal operations workflows, dashboard pages and reporting management.",
     url: "https://www.gbwallet.co",
-    stack: [
-      "React.js",
-      "Next.js",
-      "Node.js",
-      "Express.js",
-      "Redux",
-      "State Management",
-      "REST API",
-      "API Integration",
-      "Ant Design",
-      "PostgreSQL",
-      "Docker",
-      "Postman",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Responsive Design",
-      "Git"
-    ]
+    contribution: [
+      "Built the back-office web interface for internal operations.",
+      "Developed dashboard pages and reporting management workflows."
+    ],
+    stack: ["React.js", "Next.js", "Redux", "REST API", "Ant Design"],
+    platformStack: ["Node.js", "Express.js", "PostgreSQL", "Docker"]
   },
   {
-    title: "Other Projects",
-    type: "Other Projects from Work Experience",
+    title: "Back-office Applications & REST APIs",
+    type: "Business Operations",
+    role: "Programmer / Full Stack Developer · Natchat",
+    caseStudyHref: "/projects/back-office-apis",
     description:
-      "Mainly built back-office systems and internal operation workflows.",
+      "Developed React / Next.js applications and Node.js / Express REST APIs for internal workflows, CRUD features and SQL-backed data flows at Natchat.",
     url: null,
-    stack: [
-      "React.js",
-      "Next.js",
-      "Node.js",
-      "Express.js",
-      "Redux",
-      "State Management",
-      "REST API",
-      "API Integration",
-      "Ant Design",
-      "PostgreSQL",
-      "Docker",
-      "Postman",
-      "HTML",
-      "CSS",
-      "JavaScript",
-      "Responsive Design",
-      "Git"
-    ]
+    contribution: [
+      "Designed and implemented REST APIs for CRUD features and business logic.",
+      "Integrated authentication, validation, SQL structures and reporting data models."
+    ],
+    stack: ["React.js", "Next.js", "Node.js", "Express.js", "REST API", "SQL"]
   },
   {
-    title: "No Name (Cat Hotel Booking Project)",
+    title: "Cat Hotel Booking Platform",
     type: "Personal Project with Friend (In Progress)",
+    role: "Front-end Developer",
     description:
       "Currently developing a cat hotel booking platform; I handle the front-end for booking flow and core back-office pages.",
     url: null,
-    stack: [
-      "React.js",
-      "Next.js",
-      "CSS",
-      "State Management",
-      "HTML",
-      "API Integration",
-      "Responsive Design",
-      "Git"
-    ]
+    contribution: ["Developing the booking flow and core back-office pages with a friend."],
+    stack: ["React.js", "Next.js", "CSS", "API Integration", "Responsive Design"]
   },
   {
     title: "Internal Operations Systems",
     type: "Enterprise Web Apps",
+    role: "Programmer / Developer",
     description:
       "Built internal-use web systems for document storage and management, plus dashboard pages for operational and reporting workflows.",
     url: null,
-    stack: ["PHP", "CodeIgniter", "SQL Server", "HTML", "CSS", "JavaScript", "Responsive Design"]
+    contribution: [
+      "Built internal document storage and management systems.",
+      "Developed dashboards for operational and reporting workflows."
+    ],
+    stack: ["PHP", "CodeIgniter", "SQL Server", "HTML", "CSS", "JavaScript"]
   }
 ];
 
 export const contact = [
+  { label: "GitHub", value: "assadavoot", href: profile.githubHref, icon: Code2 },
   { label: "Phone", value: "080-895-4245", href: "tel:0808954245", icon: Phone },
   { label: "Email", value: "artdeath553@gmail.com", href: "mailto:artdeath553@gmail.com", icon: Mail },
   { label: "Line", value: "art-za132", href: "https://line.me/ti/p/~art-za132", icon: MessageCircle },
@@ -237,7 +226,7 @@ export const contact = [
 
 export const projectSignals = [
   { label: "Main focus", value: "Back-office, CRM, loyalty and operational tools" },
-  { label: "Best fit", value: "Senior Front End Developer / Full Stack Developer" },
+  { label: "Best fit", value: "Senior Front-end / Mid Full Stack Developer" },
   { label: "Working style", value: "Requirement analysis, reusable components and production support" }
 ];
 

@@ -6,10 +6,10 @@ import { footer } from "@/data/portfolio";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Assadavoot Anukool | Front-end / Full Stack Developer",
+  title: "Assadavoot Anukool | Front-end & Full Stack Developer",
   description:
-    "Portfolio of Assadavoot Anukool, Front-end Developer and Full Stack Developer focused on React.js, Next.js, TypeScript and Node.js.",
-  metadataBase: new URL("https://portfolio-assadavoot.vercel.app")
+    "Front-end focused Full Stack Developer with 7+ years building CRM, loyalty and back-office applications using React, Next.js, TypeScript and Node.js.",
+  metadataBase: new URL("https://portfolio-assadavoot-three.vercel.app")
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
