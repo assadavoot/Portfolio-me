@@ -163,7 +163,7 @@ export const projects: Project[] = [
     role: "Back-office Developer",
     description:
       "Built the full Back-Office web system for GB Wallet, including internal operations workflows, dashboard pages and reporting management.",
-    url: "https://www.gbwallet.co",
+    url: null,
     contribution: [
       "Built the back-office web interface for internal operations.",
       "Developed dashboard pages and reporting management workflows."
